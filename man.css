@@ -1,0 +1,400 @@
+/* قواعد عامة محسنة */
+    :root {
+      --accent: #0b63ff;
+      --accent-dark: #0047cc;
+      --bg: #f7f9fc;
+      --card: #ffffff;
+      --danger: #ff3b3b;
+      --success: #00c853;
+      --warning: #ff9800;
+      --text: #0f1724;
+      --text-light: #64748b;
+      --gradient: linear-gradient(135deg, var(--accent), #00b4ff);
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Naskh Arabic', 'Segoe UI Arabic', sans-serif;
+    }
+    
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, var(--bg), #eef3fb);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    /* الحاوية المحسنة */
+    .wrap {
+      max-width: 920px;
+      margin: 28px auto;
+      padding: 18px;
+    }
+    
+    header {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      margin-bottom: 24px;
+      padding: 16px;
+      background: var(--card);
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(15,23,36,0.05);
+    }
+    
+    .logo {
+      width: 64px;
+      height: 64px;
+      border-radius: 12px;
+      background: var(--gradient);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 800;
+      font-size: 20px;
+      box-shadow: 0 4px 10px rgba(11, 99, 255, 0.3);
+    }
+    
+    h1 {
+      font-size: 24px;
+      margin: 0;
+      color: var(--accent);
+    }
+    
+    p.lead {
+      opacity: .85;
+      font-size: 16px;
+      margin-top: 6px;
+    }
+
+    /* بطاقة المقال المحسنة */
+    .card {
+      background: var(--card);
+      padding: 24px;
+      border-radius: 18px;
+      box-shadow: 0 8px 25px rgba(15,23,36,0.08);
+      margin-top: 16px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(15,23,36,0.12);
+    }
+    
+    h2 {
+      font-size: 22px;
+      margin-bottom: 16px;
+      color: var(--accent-dark);
+      border-bottom: 2px solid rgba(11, 99, 255, 0.1);
+      padding-bottom: 8px;
+    }
+    
+    article p {
+      margin-bottom: 16px;
+      font-size: 16px;
+    }
+
+    /* الاعلان/الرابط المغرٍ محسن */
+    .ad {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 20px;
+      border-radius: 14px;
+      border: 1px solid rgba(11,99,255,0.15);
+      background: linear-gradient(180deg, rgba(11,99,255,0.05), transparent);
+      margin: 20px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .ad::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 100%;
+      height: 4px;
+      background: var(--gradient);
+    }
+    
+    .ad .title {
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 18px;
+    }
+    
+    .ad small {
+      color: var(--text-light);
+    }
+    
+    .ad a {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 10px;
+      background: var(--gradient);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      text-align: center;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(11, 99, 255, 0.3);
+      align-self: flex-start;
+    }
+    
+    .ad a:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 18px rgba(11, 99, 255, 0.4);
+    }
+
+    /* العرض بعد الضغط — شاشة "مخترق" محسنة */
+    .hacked-screen {
+      position: fixed;
+      inset: 0;
+      background: #050608;
+      color: #e6eef8;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 9999;
+      animation: fadeIn 0.5s ease;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    
+    .terminal {
+      width: 100%;
+      max-width: 980px;
+      background: #020305;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 18px 50px rgba(2,3,5,0.7);
+      border: 1px solid rgba(255,255,255,0.1);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .terminal::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, rgba(155,227,255,0.03) 0%, transparent 100%);
+      pointer-events: none;
+    }
+    
+    .term-line {
+      font-family: 'Fira Code', 'Cascadia Code', monospace, ui-monospace;
+      white-space: pre-wrap;
+      font-size: 15px;
+      color: #9be3ff;
+      margin-bottom: 8px;
+      line-height: 1.5;
+    }
+    
+    .term-line::before {
+      content: "> ";
+      color: var(--success);
+    }
+    
+    .ip {
+      font-weight: 700;
+      color: #ffd38a;
+    }
+    
+    .progress {
+      height: 12px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 10px;
+      overflow: hidden;
+      margin: 16px 0;
+      position: relative;
+    }
+    
+    .progress > i {
+      display: block;
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, #ffd38a, #ff9ea2);
+      border-radius: 10px;
+      transition: width 0.5s ease;
+    }
+    
+    .progress::after {
+      content: attr(data-progress);
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 10px;
+      color: white;
+    }
+    
+    .leak-list {
+      margin-top: 16px;
+      background: rgba(255,255,255,0.03);
+      padding: 16px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+    
+    .leak-list ul {
+      margin-top: 10px;
+      padding-right: 20px;
+    }
+    
+    .leak-list li {
+      margin-bottom: 8px;
+      padding: 8px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 6px;
+      border-right: 3px solid var(--danger);
+      animation: fadeInListItem 0.5s ease;
+    }
+    
+    @keyframes fadeInListItem {
+      from { opacity: 0; transform: translateX(10px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    /* زر الإعادة المحسن */
+    .controls {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+      justify-content: flex-end;
+    }
+    
+    .btn {
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      font-weight: 700;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .btn.ghost {
+      background: transparent;
+      color: #e6eef8;
+      border: 1px solid rgba(255,255,255,0.15);
+    }
+    
+    .btn.ghost:hover {
+      background: rgba(255,255,255,0.05);
+    }
+    
+    .btn.warn {
+      background: var(--danger);
+      color: white;
+      box-shadow: 0 4px 12px rgba(255, 59, 59, 0.3);
+    }
+    
+    .btn.warn:hover {
+      background: #ff1f1f;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(255, 59, 59, 0.4);
+    }
+
+    /* نصائح أمنية */
+    .tips {
+      margin-top: 30px;
+      background: rgba(11, 99, 255, 0.05);
+      padding: 20px;
+      border-radius: 14px;
+      border-right: 4px solid var(--accent);
+    }
+    
+    .tips h3 {
+      color: var(--accent);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .tips ul {
+      padding-right: 20px;
+    }
+    
+    .tips li {
+      margin-bottom: 10px;
+      padding: 8px 0;
+    }
+
+    /* استجابة محسنة */
+    @media (max-width: 768px) {
+      .wrap {
+        padding: 12px;
+      }
+      
+      header {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+      }
+      
+      h1 {
+        font-size: 20px;
+      }
+      
+      .logo {
+        width: 56px;
+        height: 56px;
+        font-size: 18px;
+      }
+      
+      .card {
+        padding: 18px;
+      }
+      
+      .terminal {
+        padding: 16px;
+      }
+      
+      .controls {
+        flex-direction: column;
+      }
+      
+      .btn {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 18px;
+      }
+      
+      h2 {
+        font-size: 19px;
+      }
+      
+      .ad {
+        padding: 16px;
+      }
+      
+      .terminal {
+        padding: 12px;
+      }
+      
+      .term-line {
+        font-size: 13px;
+      }
+    }

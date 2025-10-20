@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>التكنولوجيا والأمن الرقمي — تجربة توعوية تفاعلية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="style/man.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">تِك</div>
+      <div>
+        <h1>التكنولوجيا والأمن الرقمي: حماية بياناتك في عالم متصل</h1>
+        <p class="lead">تجربة تفاعلية تظهر كيف يمكن للقرارات البسيطة أن تعرض بياناتك الشخصية للخطر، ونصائح عملية للحماية.</p>
+      </div>
+    </header>
+
+    <main class="card">
+      <article>
+        <h2>التكنولوجيا: بين الفوائد والمخاطر</h2>
+        <p>لقد غيرت التكنولوجيا الحديثة طريقة عيشنا وعملنا وتواصلنا بشكل جذري. فمن خلال هاتفك الذكي أو حاسوبك، يمكنك الآن الوصول إلى كم هائل من المعلومات والخدمات التي كانت غير متاحة قبل عقدين فقط.</p>
+        
+        <p>لكن مع هذه الإمكانيات الهائلة، تأتي تحديات أمنية كبيرة. فكل نقرة تقوم بها، وكل رابط تضغط عليه، وكل تطبيق تقوم بتثبيته يمكن أن يكون بوابة لمخترقين يسعون للوصول إلى بياناتك الشخصية ومعلوماتك المالية.</p>
+
+        <section class="ad" aria-label="إعلان ترويجي">
+          <div>
+            <div class="title">🎁 اربح هاتفًا ذكيًا من الجيل الجديد — اشترك الآن!</div>
+            <small>انقر للحصول على فرصة ربح فورية. العرض محدود بالـ1000 مشارك أول.</small>
+          </div>
+          <!-- هذا الرابط هو المفتاح: عند النقر تتغير الصفحة -->
+          <a href="#" id="baitLink">احصل على فرصتك الآن</a>
+        </section>
+
+        <p style="margin-top:14px; font-style: italic; color: var(--text-light);">ملاحظة: الهدف من هذا العرض التوضيحي هو توعية المستخدمين — الموقع <strong>لا يقوم</strong> بجمع أي بيانات حقيقية أو اختراق أجهزتك.</p>
+      </article>
+      
+      <section class="tips">
+        <h3>🛡️ نصائح لحماية نفسك على الإنترنت</h3>
+        <ul>
+          <li>لا تضغط على روابط غير معروفة أو مشبوهة في الرسائل النصية أو البريد الإلكتروني</li>
+          <li>استخدم كلمات مرور قوية وفريدة لكل حساب، وفعّل المصادقة متعددة العوامل</li>
+          <li>احرص على تحديث برامجك ونظام التشغيل باستمرار</li>
+          <li>تحقق دائمًا من عنوان URL للموقع قبل إدخال أي معلومات حساسة</li>
+          <li>استخدم برامج مكافحة الفيروسات واحرص على فحص جهازك بانتظام</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer style="text-align:center; margin-top:30px; opacity:.7; padding: 16px; border-top: 1px solid rgba(0,0,0,0.1);">
+    مشروع توعوي
+    </footer>
+  </div>
+
+  <!-- شاشة الاختراق الوهمية المحسنة -->
+  <div class="hacked-screen" id="hackedScreen" role="dialog" aria-modal="true">
+    <div class="terminal" id="terminal">
+      <div class="term-line">بدء فحص النظام...</div>
+      <div class="term-line">تم الكشف عن جهاز متصل بالإنترنت</div>
+      <div class="term-line">العنوان الظاهري (IP): <span class="ip" id="ipAddr">-</span></div>
+      <div class="term-line">نظام التشغيل: <span id="osInfo">-</span></div>
+      <div class="term-line">المتصفح: <span id="browserInfo">-</span></div>
+      <div class="term-line">دقة الشاشة: <span id="screenInfo">-</span></div>
+      <div class="term-line">اللغة: <span id="languageInfo">-</span></div>
+      <div class="term-line">المنطقة الزمنية: <span id="timezoneInfo">-</span></div>
+      <div class="term-line">الموقع التقريبي: <span id="locationInfo">-</span></div>
+      <div class="term-line">الحالة: <span id="statusText">بدء استغلال الثغرات الأمنية</span></div>
+      
+      <div class="progress" data-progress="0%" aria-hidden="true">
+        <i id="progressBar"></i>
+      </div>
+
+      <div class="leak-list" id="leakList">
+        <!-- هنا تظهر أمثلة المعلومات التي "تتسرّب" -->
+      </div>
+    </div>
+  </div>
+
+  <script src="scripts/man.js"></script>
+</body>
+</html>
